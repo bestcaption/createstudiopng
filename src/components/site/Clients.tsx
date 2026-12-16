@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 
 const clients = [
   "Dreambeach Festival",
-  "Taberna Jicales",
+  "Jicales Restaurante",
   "Aua Pure Water",
   "The Mountains Hotel",
   "Álvaro Automóviles",

@@ -26,7 +26,7 @@ const packs = [
     features: [
       "Todo lo de Culture",
       "Contenido planificado para varias redes, con series y campañas",
-      "Embudos de venta",
+      "Embudos de venta: convertimos seguidores en clientes",
       "Gestión del canal de WhatsApp",
       "Gestión de mensajes y atención al cliente",
     ],

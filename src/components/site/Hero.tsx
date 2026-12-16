@@ -61,8 +61,9 @@ export function Hero() {
           transition={{ duration: 0.8, delay: 0.9 }}
           className="mx-auto mt-10 max-w-2xl text-center text-lg text-muted-foreground text-balance md:text-xl"
         >
-          <span className="text-foreground">Fotografía, vídeo y redes sociales</span> para negocios
-          de Osuna y Sevilla. Creamos el contenido, lo publicamos y medimos qué te trae clientes.
+          <span className="text-foreground">Estrategia de redes sociales</span> para negocios de
+          Osuna y Sevilla. Damos identidad a tu marca, mostramos a las personas que hay detrás y
+          medimos qué te trae clientes.
         </motion.p>
 
         <motion.div

@@ -8,7 +8,7 @@ export function Footer() {
         <div>
           <Logo className="h-8 w-auto" />
           <p className="mt-5 max-w-sm text-sm text-muted-foreground">
-            Defensores de tu marca. Fotografía, vídeo y redes sociales para negocios de Osuna y
+            Defensores de tu marca. Estrategia, identidad y redes sociales para negocios de Osuna y
             Sevilla.
           </p>
         </div>

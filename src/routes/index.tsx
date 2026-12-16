@@ -15,20 +15,20 @@ import { Footer } from "@/components/site/Footer";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Creatê | Fotografía, vídeo y redes sociales en Osuna y Sevilla" },
+      { title: "Creatê | Estrategia y redes sociales para negocios de Osuna y Sevilla" },
       {
         name: "description",
         content:
-          "Creamos contenido y gestionamos las redes de negocios locales para atraer clientes.",
+          "Damos identidad a tu negocio, mostramos a las personas que hay detrás y gestionamos tus redes para atraer clientes.",
       },
       {
         property: "og:title",
-        content: "Creatê | Fotografía, vídeo y redes sociales en Osuna y Sevilla",
+        content: "Creatê | Estrategia y redes sociales para negocios de Osuna y Sevilla",
       },
       {
         property: "og:description",
         content:
-          "Creamos contenido y gestionamos las redes de negocios locales para atraer clientes.",
+          "Damos identidad a tu negocio, mostramos a las personas que hay detrás y gestionamos tus redes para atraer clientes.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://createstudiopng.es/" },

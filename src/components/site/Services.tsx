@@ -1,9 +1,31 @@
 import { motion } from "framer-motion";
+import { Clapperboard, Compass, Fingerprint, TrendingUp } from "lucide-react";
 
 const services = [
-  { t: "Contenido", d: "Fotografía, vídeo y diseño gráfico." },
-  { t: "Gestión de redes", d: "Estrategia, calendario, publicación, comunidad e informes." },
-  { t: "Captación", d: "Embudos de venta, automatización y seguimiento de clientes." },
+  {
+    icon: Compass,
+    t: "Estrategia",
+    d: "Estudiamos tu negocio y a tu público. Decidimos qué contar, a quién y para qué.",
+    tags: ["Tu negocio", "Tu público", "Tus objetivos"],
+  },
+  {
+    icon: Fingerprint,
+    t: "Identidad",
+    d: "Damos a tu marca una imagen y una voz propias, y mostramos a las personas que hay detrás.",
+    tags: ["Imagen de marca", "Tono", "Tu equipo"],
+  },
+  {
+    icon: Clapperboard,
+    t: "Contenido",
+    d: "Fotografía, vídeo y diseño pensados para contar tu historia, no para rellenar.",
+    tags: ["Fotografía", "Vídeo", "Diseño"],
+  },
+  {
+    icon: TrendingUp,
+    t: "Gestión y resultados",
+    d: "Publicamos, respondemos a tu comunidad y cada mes te contamos qué te ha traído clientes.",
+    tags: ["Publicación", "Comunidad", "Informe mensual"],
+  },
 ];
 
 export function Services() {
@@ -20,50 +42,65 @@ export function Services() {
           <div className="max-w-2xl">
             <span className="text-xs uppercase tracking-[0.2em] text-muted-foreground">Servicios</span>
             <h2 className="mt-6 font-display text-5xl leading-[1.05] text-foreground md:text-7xl text-balance">
-              Todo lo que hacemos <span className="italic text-muted-foreground">por ti</span>.
+              No es solo foto y vídeo. <span className="italic text-muted-foreground">Es una estrategia completa</span>.
             </h2>
           </div>
           <p className="max-w-sm text-muted-foreground">
-            Olvídate de contratar a varios proveedores. Un solo equipo se encarga de todo.
+            Un solo equipo se encarga de todo, de la primera idea a los resultados.
           </p>
         </motion.div>
 
-        <ul className="mt-16 divide-y divide-border border-y border-border">
-          {services.map((s, i) => (
-            <motion.li
-              key={s.t}
-              initial={{ opacity: 0, x: -20 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true, margin: "-40px" }}
-              transition={{ duration: 0.5, delay: i * 0.06 }}
-              className="group grid cursor-default grid-cols-12 items-center gap-x-6 gap-y-3 px-2 py-9 transition-colors hover:bg-background/60 md:px-6"
-            >
-              <span className="col-span-2 font-display text-sm text-sand-deep md:col-span-1 md:text-base">
-                {String(i + 1).padStart(2, "0")}
-              </span>
-              <span className="col-span-10 font-display text-4xl text-foreground transition-transform group-hover:translate-x-2 md:col-span-5 md:text-5xl">
-                {s.t}
-              </span>
-              <span className="col-span-12 text-muted-foreground md:col-span-6">{s.d}</span>
-            </motion.li>
-          ))}
-        </ul>
-
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
-          className="mt-10 rounded-3xl border border-border bg-background p-8 md:flex md:items-center md:justify-between md:gap-10 md:p-10"
-        >
-          <div>
-            <span className="text-xs uppercase tracking-[0.2em] text-sand-deep">Servicio complementario</span>
-            <h3 className="mt-3 font-display text-3xl text-foreground md:text-4xl">Branding</h3>
-          </div>
-          <p className="mt-4 max-w-md text-muted-foreground md:mt-0">
-            Creamos o renovamos la imagen de tu marca: logo, colores y estilo.
-          </p>
-        </motion.div>
+        <ol className="mt-16 grid gap-6 md:grid-cols-2">
+          {services.map((s, i) => {
+            const dark = i === 0;
+            return (
+              <motion.li
+                key={s.t}
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "-40px" }}
+                transition={{ duration: 0.6, delay: i * 0.08 }}
+                className={`group relative overflow-hidden rounded-[2rem] border p-8 transition-all duration-500 hover:-translate-y-1 md:p-10 ${
+                  dark
+                    ? "border-foreground bg-foreground text-background"
+                    : "border-border bg-background text-foreground hover:border-foreground/40"
+                }`}
+              >
+                <span
+                  aria-hidden
+                  className={`pointer-events-none absolute -right-2 -top-6 font-display text-[9rem] leading-none transition-transform duration-500 group-hover:-translate-y-1 ${
+                    dark ? "text-background/10" : "text-secondary"
+                  }`}
+                >
+                  {String(i + 1).padStart(2, "0")}
+                </span>
+                <span
+                  className={`relative flex h-14 w-14 items-center justify-center rounded-full ${
+                    dark ? "bg-sand text-ink" : "bg-secondary text-foreground"
+                  }`}
+                >
+                  <s.icon size={24} strokeWidth={1.5} />
+                </span>
+                <h3 className="relative mt-8 font-display text-4xl md:text-5xl">{s.t}</h3>
+                <p className={`relative mt-4 max-w-md ${dark ? "text-background/75" : "text-muted-foreground"}`}>
+                  {s.d}
+                </p>
+                <ul className="relative mt-8 flex flex-wrap gap-2">
+                  {s.tags.map((tag) => (
+                    <li
+                      key={tag}
+                      className={`rounded-full border px-3.5 py-1.5 text-xs ${
+                        dark ? "border-background/25 text-background/80" : "border-border text-muted-foreground"
+                      }`}
+                    >
+                      {tag}
+                    </li>
+                  ))}
+                </ul>
+              </motion.li>
+            );
+          })}
+        </ol>
       </div>
     </section>
   );

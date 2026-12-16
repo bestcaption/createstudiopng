@@ -9,8 +9,8 @@ import { submitContact } from "@/lib/contact.functions";
 import { Pending } from "./Pending";
 
 const CONTACT_EMAIL = "createstudio.png@gmail.com";
-// [PENDIENTE] Número de WhatsApp con prefijo y sin espacios, por ejemplo "34600000000".
-const WHATSAPP_NUMBER = "";
+// Prefijo y número, sin espacios ni "+".
+const WHATSAPP_NUMBER = "34635194379";
 
 type Field = "name" | "business" | "phone" | "privacy";
 

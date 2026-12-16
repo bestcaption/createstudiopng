@@ -1,7 +1,33 @@
 import { motion } from "framer-motion";
 import { Pending } from "./Pending";
+import { Reviews } from "./Reviews";
 
-const steps = ["Cómo estaba", "Qué hicimos", "Qué cambió"];
+const cases = [
+  {
+    name: "Jicales Restaurante",
+    place: "Osuna",
+    result: "Vende 3 veces más",
+    before: "No tenía presencia en redes sociales.",
+    work: "Renovamos su imagen y pusimos el foco en su equipo, no solo en los platos.",
+    after: "Triplicó sus ventas, se percibe como un restaurante de más valor y hoy es un referente en Osuna.",
+  },
+  {
+    name: "Dehesa Burger's",
+    place: "Fuentes de León",
+    result: "De cero a referente",
+    before: "Era un negocio nuevo, sin un rumbo claro.",
+    work: "Creamos su marca desde cero: una identidad propia y un contenido cercano.",
+    after: "Es la hamburguesería de referencia en su pueblo y alrededores, con público joven y de mediana edad.",
+  },
+  {
+    name: "Tecnocasa Osuna",
+    place: "Osuna",
+    result: "De vendedores a personas que ayudan",
+    before: "Solo publicaba anuncios de venta y alquiler.",
+    work: "Mantuvimos su identidad y mostramos al equipo que hay detrás de cada operación.",
+    after: "La gente ya no ve vendedores: ve personas que le ayudan a encontrar su casa. Más interacción, más interés y más ventas.",
+  },
+];
 
 export function Cases() {
   return (
@@ -21,9 +47,9 @@ export function Cases() {
         </motion.div>
 
         <div className="mt-16 grid gap-6 md:grid-cols-3">
-          {[1, 2, 3].map((n, i) => (
+          {cases.map((c, i) => (
             <motion.article
-              key={n}
+              key={c.name}
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-60px" }}
@@ -31,60 +57,34 @@ export function Cases() {
               className="flex flex-col overflow-hidden rounded-[2rem] border border-border bg-background"
             >
               <div className="flex aspect-[4/3] items-center justify-center border-b border-dashed border-border bg-secondary p-6 text-center">
-                <Pending>foto o vídeo del caso {n}</Pending>
+                <Pending>foto o vídeo de {c.name}</Pending>
               </div>
               <div className="flex flex-1 flex-col p-8">
-                <h3 className="font-display text-3xl text-foreground">
-                  <Pending>nombre del negocio</Pending>
-                </h3>
-                <dl className="mt-6 space-y-5">
-                  {steps.map((s) => (
-                    <div key={s}>
-                      <dt className="text-xs uppercase tracking-[0.2em] text-sand-deep">{s}</dt>
-                      <dd className="mt-2 text-sm text-muted-foreground">
-                        <Pending />
-                      </dd>
-                    </div>
-                  ))}
+                <span className="text-xs uppercase tracking-[0.2em] text-muted-foreground">{c.place}</span>
+                <h3 className="mt-2 font-display text-3xl text-foreground">{c.name}</h3>
+                <p className="mt-4 w-fit rounded-full bg-foreground px-4 py-1.5 text-xs font-medium text-background">
+                  {c.result}
+                </p>
+                <dl className="mt-7 space-y-5">
+                  <div>
+                    <dt className="text-xs uppercase tracking-[0.2em] text-sand-deep">Cómo estaba</dt>
+                    <dd className="mt-2 text-sm text-muted-foreground">{c.before}</dd>
+                  </div>
+                  <div>
+                    <dt className="text-xs uppercase tracking-[0.2em] text-sand-deep">Qué hicimos</dt>
+                    <dd className="mt-2 text-sm text-muted-foreground">{c.work}</dd>
+                  </div>
+                  <div>
+                    <dt className="text-xs uppercase tracking-[0.2em] text-sand-deep">Qué cambió</dt>
+                    <dd className="mt-2 text-sm text-foreground">{c.after}</dd>
+                  </div>
                 </dl>
               </div>
             </motion.article>
           ))}
         </div>
 
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-60px" }}
-          transition={{ duration: 0.8 }}
-          className="mt-24"
-        >
-          <h3 className="font-display text-4xl text-foreground md:text-5xl">
-            Lo que dicen <span className="italic text-muted-foreground">nuestros clientes</span>.
-          </h3>
-          <div className="mt-10 grid gap-px overflow-hidden rounded-3xl border border-border bg-border md:grid-cols-3">
-            {[1, 2, 3].map((n) => (
-              <figure key={n} className="flex flex-col bg-background p-8 md:p-10">
-                <blockquote className="flex-1 font-display text-2xl leading-snug text-foreground">
-                  “<Pending>testimonio {n}</Pending>”
-                </blockquote>
-                <figcaption className="mt-8 flex items-center gap-4">
-                  <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full border border-dashed border-border bg-secondary text-[0.6rem] uppercase tracking-wider text-muted-foreground">
-                    Foto
-                  </span>
-                  <span className="min-w-0 text-sm">
-                    <span className="block text-foreground">
-                      <Pending>nombre</Pending>
-                    </span>
-                    <span className="mt-1 block text-muted-foreground">
-                      <Pending>negocio</Pending>
-                    </span>
-                  </span>
-                </figcaption>
-              </figure>
-            ))}
-          </div>
-        </motion.div>
+        <Reviews />
       </div>
     </section>
   );

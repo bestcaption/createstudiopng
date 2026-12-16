@@ -13,8 +13,8 @@ export function Intro() {
         >
           Publicar por publicar no trae clientes.{" "}
           <span className="italic text-sand-deep">
-            Planificamos cada contenido con un objetivo, medimos si lo cumple y, si no, cambiamos
-            la estrategia.
+            Entendemos tu negocio, le damos una identidad, mostramos a las personas que hay
+            detrás y medimos qué funciona.
           </span>
         </motion.p>
       </div>

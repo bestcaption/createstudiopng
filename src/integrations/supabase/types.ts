@@ -42,6 +42,25 @@ export type Database = {
         }
         Relationships: []
       }
+      google_reviews_cache: {
+        Row: {
+          fetched_at: string
+          payload: NonNullable<Json>
+          place_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          fetched_at?: string
+          payload: NonNullable<Json>
+          place_id: string
+        }
+        Update: {
+          fetched_at?: string
+          payload?: NonNullable<Json>
+          place_id?: string
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
