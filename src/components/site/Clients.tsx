@@ -21,7 +21,7 @@ const clients = [
 
 export function Clients() {
   return (
-    <section id="clientes" className="relative isolate overflow-hidden bg-foreground py-32 text-background md:py-44 grain">
+    <section id="clientes" className="relative isolate overflow-hidden bg-foreground py-28 text-background md:py-40 grain">
       <motion.div
         aria-hidden
         className="absolute -left-32 top-1/3 h-[500px] w-[500px] rounded-full bg-sand-deep/30 blob"
@@ -78,8 +78,7 @@ export function Clients() {
         </div>
 
         <p className="mt-12 max-w-xl text-sm text-background/60">
-          Marcas de hostelería, moda, bienestar, deporte, hospitality y eventos confían en Creatê
-          para construir presencia, comunidad y ventas.
+          Negocios de hostelería, moda, bienestar, deporte, hoteles y eventos confían en Creatê.
         </p>
       </div>
     </section>

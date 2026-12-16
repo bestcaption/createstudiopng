@@ -2,43 +2,39 @@ import { createFileRoute } from "@tanstack/react-router";
 import { Nav } from "@/components/site/Nav";
 import { Hero } from "@/components/site/Hero";
 import { Marquee } from "@/components/site/Marquee";
-import { Problem } from "@/components/site/Problem";
-import { Vision } from "@/components/site/Vision";
+import { Intro } from "@/components/site/Intro";
+import { Cases } from "@/components/site/Cases";
 import { Metrics } from "@/components/site/Metrics";
 import { Services } from "@/components/site/Services";
 import { Packs } from "@/components/site/Packs";
 import { Clients } from "@/components/site/Clients";
-import { Experience } from "@/components/site/Experience";
+import { About } from "@/components/site/About";
 import { Contact } from "@/components/site/Contact";
 import { Footer } from "@/components/site/Footer";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Creatê — Defensores de tu marca" },
+      { title: "Creatê | Fotografía, vídeo y redes sociales en Osuna y Sevilla" },
       {
         name: "description",
         content:
-          "Estudio creativo que humaniza marcas y convierte redes sociales en crecimiento real. Estrategia, branding y contenido cinematográfico.",
+          "Creamos contenido y gestionamos las redes de negocios locales para atraer clientes.",
       },
-      { property: "og:title", content: "Creatê — Defensores de tu marca" },
+      {
+        property: "og:title",
+        content: "Creatê | Fotografía, vídeo y redes sociales en Osuna y Sevilla",
+      },
       {
         property: "og:description",
         content:
-          "Olvídate del contenido de relleno. Convertimos tus redes sociales en un motor de negocio medido, escalable y diseñado para vender.",
+          "Creamos contenido y gestionamos las redes de negocios locales para atraer clientes.",
       },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "/" },
+      { property: "og:url", content: "https://createstudiopng.es/" },
+      { name: "twitter:card", content: "summary" },
     ],
-    links: [
-      { rel: "canonical", href: "/" },
-      { rel: "preconnect", href: "https://fonts.googleapis.com" },
-      { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
-      {
-        rel: "stylesheet",
-        href: "https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&display=swap",
-      },
-    ],
+    links: [{ rel: "canonical", href: "https://createstudiopng.es/" }],
   }),
   component: Index,
 });
@@ -49,13 +45,13 @@ function Index() {
       <Nav />
       <Hero />
       <Marquee />
-      <Problem />
-      <Vision />
+      <Intro />
+      <Cases />
       <Metrics />
       <Clients />
       <Services />
       <Packs />
-      <Experience />
+      <About />
       <Contact />
       <Footer />
     </main>

@@ -15,16 +15,10 @@ const stats = [
     note: "Horas acumuladas en contenido de vídeo de nuestros clientes.",
   },
   {
-    v: 300,
-    suf: "%",
-    label: "Aumento de facturación",
-    note: "Clientes que han triplicado su facturación con nuestra estrategia.",
-  },
-  {
     v: 6.30,
     suf: "",
     label: "Engagement medio",
-    note: "Tasa entre 2,50 y 10,10 (lo habitual del mercado es 2 a 3).",
+    note: "Porcentaje de seguidores que interactúan. Entre 2,50 y 10,10 (lo habitual es de 2 a 3).",
     decimals: 2,
   },
 
@@ -32,7 +26,7 @@ const stats = [
 
 export function Metrics() {
   return (
-    <section id="resultados" className="relative py-32 md:py-44">
+    <section id="resultados" className="relative pb-28 md:pb-40">
       <div className="mx-auto max-w-6xl px-6">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -43,19 +37,18 @@ export function Metrics() {
         >
           <div className="max-w-2xl">
             <span className="text-xs uppercase tracking-[0.2em] text-muted-foreground">Resultados</span>
-            <h2 className="mt-6 font-display text-5xl leading-[1.05] text-foreground md:text-7xl text-balance">
-              Donde otros ven números, nosotros vemos{" "}
-              <span className="italic text-muted-foreground">estrategia y claridad</span>.
+            <h2 className="mt-6 font-display text-4xl leading-[1.05] text-foreground md:text-6xl text-balance">
+              Lo que hemos conseguido{" "}
+              <span className="italic text-muted-foreground">para nuestros clientes</span>.
             </h2>
           </div>
           <p className="max-w-sm text-muted-foreground">
-            Aceleramos el crecimiento de tu marca eliminando las suposiciones. Aquí conoces por qué
-            está funcionando todo. O por qué algo no va tan bien. Validamos hipótesis, testeamos cada
-            variable y decidimos basándonos en analítica real para asegurar tu rentabilidad.
+            Medimos cada contenido para saber qué funciona y qué no. Así decidimos con datos, no
+            con suposiciones.
           </p>
         </motion.div>
 
-        <div className="mt-20 grid gap-px overflow-hidden rounded-3xl border border-border bg-border md:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-20 grid gap-px overflow-hidden rounded-3xl border border-border bg-border md:grid-cols-3">
           {stats.map((s, i) => (
             <motion.div
               key={s.label}

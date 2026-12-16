@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 
 export function Hero() {
   return (
-    <section id="top" className="relative isolate overflow-hidden grain pt-40 pb-28 md:pt-52 md:pb-40">
+    <section id="top" className="relative isolate overflow-hidden grain pt-40 pb-20 md:pt-52 md:pb-28">
       {/* Ambient blobs */}
       <div className="pointer-events-none absolute inset-0 -z-10">
         <motion.div
@@ -61,10 +61,8 @@ export function Hero() {
           transition={{ duration: 0.8, delay: 0.9 }}
           className="mx-auto mt-10 max-w-2xl text-center text-lg text-muted-foreground text-balance md:text-xl"
         >
-          Olvídate del contenido de relleno. Convertimos tus redes sociales en un{" "}
-          <span className="text-foreground">motor de negocio</span> medido,{" "}
-          <span className="text-foreground">escalable</span> y diseñado para{" "}
-          <span className="text-foreground">vender</span>.
+          <span className="text-foreground">Fotografía, vídeo y redes sociales</span> para negocios
+          de Osuna y Sevilla. Creamos el contenido, lo publicamos y medimos qué te trae clientes.
         </motion.p>
 
         <motion.div
@@ -75,16 +73,16 @@ export function Hero() {
         >
           <a
             href="#contacto"
-            className="group inline-flex items-center gap-2 rounded-full bg-foreground px-7 py-3.5 text-sm font-medium text-background transition-all hover:scale-[1.02]"
+            className="group inline-flex items-center gap-2 rounded-full bg-foreground px-7 py-3.5 text-center text-sm font-medium text-background transition-all hover:scale-[1.02]"
           >
-            Defendamos tu marca
+            Pide una revisión gratuita de tu perfil
             <span className="transition-transform group-hover:translate-x-1">→</span>
           </a>
           <a
-            href="#resultados"
+            href="#casos"
             className="inline-flex items-center gap-2 rounded-full border border-border bg-background/60 px-7 py-3.5 text-sm font-medium text-foreground backdrop-blur transition-colors hover:bg-accent"
           >
-            Ver resultados
+            Ver casos
           </a>
         </motion.div>
 
@@ -93,7 +91,7 @@ export function Hero() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 1.6, duration: 1 }}
-          className="mt-24 flex justify-center"
+          className="mt-16 flex justify-center"
         >
           <div className="flex h-10 w-6 items-start justify-center rounded-full border border-border p-1.5">
             <motion.span
