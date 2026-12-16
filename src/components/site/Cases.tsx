@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { Reviews } from "./Reviews";
 import jicalesLogo from "@/assets/jicales-restaurante.png.asset.json";
 import dehesaLogo from "@/assets/dehesa-burgers.png.asset.json";
-import tecnocasaLogo from "@/assets/tecnocasa-osuna.jpg.asset.json";
+import tecnocasaLogo from "@/assets/tecnocasa-calidad.jpg.asset.json";
 
 const cases = [
   {
@@ -18,7 +18,7 @@ const cases = [
   {
     name: "Dehesa Burger's",
     logo: dehesaLogo.url,
-    logoClass: "object-contain bg-secondary",
+    logoClass: "object-cover bg-secondary",
     place: "Fuentes de León",
     result: "De cero a referente",
     before: "Era un negocio nuevo, sin un rumbo claro.",
@@ -28,7 +28,7 @@ const cases = [
   {
     name: "Tecnocasa Osuna",
     logo: tecnocasaLogo.url,
-    logoClass: "object-contain bg-secondary",
+    logoClass: "object-cover bg-secondary",
     place: "Osuna",
     result: "De vendedores a personas que ayudan",
     before: "Solo publicaba anuncios de venta y alquiler.",
