@@ -17,13 +17,13 @@ const services = [
   {
     icon: Clapperboard,
     t: "Contenido",
-    d: "Fotografía, vídeo y diseño pensados para contar tu historia, no para rellenar.",
+    d: "Fotografía, video y diseño que genera negocio real, sin relleno y sin saber para qué se sube.",
     tags: ["Fotografía", "Vídeo", "Diseño"],
   },
   {
     icon: TrendingUp,
     t: "Gestión y resultados",
-    d: "Publicamos, respondemos a tu comunidad y cada mes te contamos qué te ha traído clientes.",
+    d: "Estadística de tu negocio, pulso constante: pisa sobre seguro. Si el dato cambia, tú ya lo sabes: cero pasos en falso.",
     tags: ["Publicación", "Comunidad", "Informe mensual"],
   },
 ];

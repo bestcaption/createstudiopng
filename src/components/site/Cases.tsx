@@ -1,10 +1,14 @@
 import { motion } from "framer-motion";
-import { Pending } from "./Pending";
 import { Reviews } from "./Reviews";
+import jicalesLogo from "@/assets/jicales-restaurante.png.asset.json";
+import dehesaLogo from "@/assets/dehesa-burgers.png.asset.json";
+import tecnocasaLogo from "@/assets/tecnocasa-osuna.jpg.asset.json";
 
 const cases = [
   {
     name: "Jicales Restaurante",
+    logo: jicalesLogo.url,
+    logoClass: "object-cover bg-foreground",
     place: "Osuna",
     result: "Vende 3 veces más",
     before: "No tenía presencia en redes sociales.",
@@ -13,6 +17,8 @@ const cases = [
   },
   {
     name: "Dehesa Burger's",
+    logo: dehesaLogo.url,
+    logoClass: "object-contain bg-secondary",
     place: "Fuentes de León",
     result: "De cero a referente",
     before: "Era un negocio nuevo, sin un rumbo claro.",
@@ -21,6 +27,8 @@ const cases = [
   },
   {
     name: "Tecnocasa Osuna",
+    logo: tecnocasaLogo.url,
+    logoClass: "object-contain bg-secondary",
     place: "Osuna",
     result: "De vendedores a personas que ayudan",
     before: "Solo publicaba anuncios de venta y alquiler.",
@@ -56,8 +64,15 @@ export function Cases() {
               transition={{ duration: 0.7, delay: i * 0.08 }}
               className="flex flex-col overflow-hidden rounded-[2rem] border border-border bg-background"
             >
-              <div className="flex aspect-[4/3] items-center justify-center border-b border-dashed border-border bg-secondary p-6 text-center">
-                <Pending>foto o vídeo de {c.name}</Pending>
+              <div className="aspect-[4/3] overflow-hidden border-b border-border">
+                <img
+                  src={c.logo}
+                  alt={`Logo de ${c.name}`}
+                  loading="lazy"
+                  width={480}
+                  height={360}
+                  className={`h-full w-full ${c.logoClass}`}
+                />
               </div>
               <div className="flex flex-1 flex-col p-8">
                 <span className="text-xs uppercase tracking-[0.2em] text-muted-foreground">{c.place}</span>

@@ -6,3 +6,4 @@
 - Nav and Footer are shared with the legal pages, so their section links use `<Link to="/" hash="...">`, not bare `#hash` anchors.
 - Tests live in `src/test/` and run with `bunx vitest run`.
 - Testimonials come only from the studio's Google listing: `Reviews.tsx` links to it until the Google Maps connection is linked; `google_reviews_cache` is reserved for caching those reviews server-side. Why: no invented testimonials, and Places calls must not run on every page view.
+- Case-study logos use CDN asset pointers in `Cases.tsx` with reserved image space and lazy loading; client logos do not replace Creatê's favicon. Why: customer branding belongs to its case, not to the studio's site identity.

@@ -45,7 +45,7 @@ export function Clients() {
         >
           <span className="text-xs uppercase tracking-[0.2em] text-background/60">Clientes</span>
           <h2 className="mt-6 font-display text-5xl leading-[1.05] md:text-7xl text-balance">
-            Algunas <span className="italic text-sand">empresas</span> que han confiado en nuestro trabajo.
+            <span className="italic text-sand">Empresas</span> que han conseguido sus objetivos con nosotros.
           </h2>
         </motion.div>
 
