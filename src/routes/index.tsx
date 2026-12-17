@@ -8,7 +8,6 @@ import { Metrics } from "@/components/site/Metrics";
 import { Services } from "@/components/site/Services";
 import { Packs } from "@/components/site/Packs";
 import { Clients } from "@/components/site/Clients";
-import { About } from "@/components/site/About";
 import { Contact } from "@/components/site/Contact";
 import { Footer } from "@/components/site/Footer";
 
@@ -51,7 +50,6 @@ function Index() {
       <Clients />
       <Services />
       <Packs />
-      <About />
       <Contact />
       <Footer />
     </main>

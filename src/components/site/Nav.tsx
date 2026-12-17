@@ -8,7 +8,6 @@ const links = [
   { hash: "casos", label: "Casos" },
   { hash: "servicios", label: "Servicios" },
   { hash: "packs", label: "Packs" },
-  { hash: "quienes-somos", label: "Quiénes somos" },
   { hash: "contacto", label: "Contacto" },
 ];
 
